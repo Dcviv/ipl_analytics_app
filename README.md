@@ -23,7 +23,7 @@ Python and Streamlit — analysing 16 seasons of IPL data across
   and recent form (exponential decay)
 - Fully customisable scoring weights
 
-### 🔬 Tab 3 — Hypothesis Testing Lab
+### 🔬 Tab 3 — Hypothesis Testing
 - 5 statistical tests using Chi-Square and Pearson Correlation
 - Adjustable confidence levels (90%, 95%, 99%)
 - Plain English interpretation of every result
